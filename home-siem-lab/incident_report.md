@@ -17,7 +17,7 @@ A simulated SSH brute-force attack was launched from a Kali Linux VM against an 
 | Time (UTC) | Event |
 |---|---|
 | 20:18:24.901 | First failed SSH authentication attempt logged (`vboxuser`) |
-| 20:18:24.908 | Second failed authentication attempt (11ms later) |
+| 20:18:24.908 | Second failed authentication attempt (7ms later) |
 | 20:18:24.908 | Third failed authentication attempt |
 | 20:18:24.912 | Fourth failed authentication attempt |
 | ~20:19 | Kibana detection rule evaluated the last 5-minute window and fired an alert |
